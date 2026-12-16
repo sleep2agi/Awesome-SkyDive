@@ -68,6 +68,8 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 - **[UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive)** — Native SwiftUI + AppKit (`Apache-2.0`) macOS desktop guidance and control agent with on-device speech.
 - **[colonelpanic8/freefall](https://github.com/colonelpanic8/freefall)** — Unofficial native Rust client (`MIT`) for Linux (Wayland/X11) & Android with WebRTC, click-through ink overlays, and floating bar.
 
+- **[lancelin111/open-skydive](https://github.com/lancelin111/open-skydive)** — Sub-100ms macOS real-time computer-use stack (Swift 6 client on Freefall + Python cloud engine): Skydive-style Shadow KV visual cache, zero-wait Micro-DSL streaming, local Guardian safety gate (0.012 ms), and MCP server. MIT, model-agnostic (self-reported 93.9 ms median first-action latency on self-hosted A100).
+
 ### MCP-Integrated & Robotics Extensions
 
 - **[LambdaHumanoid/Awesome-skydive-robotics](https://github.com/LambdaHumanoid/Awesome-skydive-robotics)** — Curated experiments, demos, and benchmarks exploring Skydive-style streaming computer-use interfaces for embodied AI and robotics.
