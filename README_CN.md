@@ -57,6 +57,7 @@
 - **[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)** — 零费用、零 API Key 的纯本地音视频桌面操控助手，基于 Ollama（`0.12.11+` 首 Token logprobs 充当快脑决策器）实现全链路本地闭环。
 - **[Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive)** — macOS 语音操控 Agent (`Apache-2.0`)，结合 Apple Silicon 本地 MLX 语音模型与多模态大模型，支持随时打断。
 - **[obangw/OpenSkydive](https://github.com/obangw/OpenSkydive)** — 开源 macOS 语音桌面助手 (`MIT`)，融合 MOSS-Live 1.1 与 NorthCUA-Pro 实现连续桌面操控。
+- **[ChiragPatankar/openly](https://github.com/ChiragPatankar/openly)** — 基于 OpenSky 的 Electron (`MIT`) macOS 语音 + 文字桌面 Agent，新增「教一次」：说 "watch me"，操作一遍，说 "done"，即把点击保存为可语音调用的命名技能，按无障碍名称或按钮图像定位每一步（4 步计算器技能约 2 秒回放完成）。本地 Ollama (`qwen3-vl:2b`) + whisper.cpp 运行；隐私模式在代码层拒绝一切外发连接。
 
 ### Rust / Swift / Go 原生极速实现
 

@@ -58,6 +58,7 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 - **[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)** — Fully local, free, open-source audio + screen computer-use assistant powered by Ollama (`0.12.11+` first-token logprobs decider) with zero API keys required.
 - **[Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive)** — macOS agentic voice control (`Apache-2.0`) pairing local MLX speech models with multimodal LLMs and interruptible execution.
 - **[obangw/OpenSkydive](https://github.com/obangw/OpenSkydive)** — Open-source macOS voice desktop assistant (`MIT`) combining MOSS-Live 1.1 and NorthCUA-Pro for continuous desktop control.
+- **[ChiragPatankar/openly](https://github.com/ChiragPatankar/openly)** — Electron (`MIT`) macOS voice + text desktop agent built on OpenSky, adding *teach it once*: say "watch me", do a task, say "done", and it saves the clicks as a named skill you replay by voice, finding each button by accessibility name or by its picture (a taught 4-step Calculator skill replays in ~2 s). Runs on local Ollama (`qwen3-vl:2b`) + whisper.cpp; Private mode refuses every outbound connection in code.
 
 ### Ultra-Fast Native Rust / Swift / Go Implementations
 
