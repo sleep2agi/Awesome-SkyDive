@@ -59,6 +59,8 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 - **[Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive)** — macOS agentic voice control (`Apache-2.0`) pairing local MLX speech models with multimodal LLMs and interruptible execution.
 - **[obangw/OpenSkydive](https://github.com/obangw/OpenSkydive)** — Open-source macOS voice desktop assistant (`MIT`) combining MOSS-Live 1.1 and NorthCUA-Pro for continuous desktop control.
 
+- **[neel542/glide](https://github.com/neel542/glide)**: Native Swift macOS agent (`MIT`) that reads the screen as text through the accessibility tree, so a local LM Studio model (Qwen4 35B, or Holo-3.1-4B on 16 GB Macs) plans a batch of clicks in about 0.6 s. On-device speech; can also run on a Claude or ChatGPT plan, and has an MCP server for Claude Code and Codex.
+
 ### Ultra-Fast Native Rust / Swift / Go Implementations
 
 - **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** — 16.3 MB single native Rust binary (`MIT / Apache-2.0`) with `<6 ms` 1080p capture, `10.7 ms` emergency stop ack, `49 ms/step` desktop loops (`<25 ms/step` with Dexter 0.8B), and built-in MCP stdio server.
