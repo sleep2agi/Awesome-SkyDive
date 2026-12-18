@@ -49,6 +49,7 @@
 ### 跨平台桌面客户端
 
 - **[saadkamal/opensky](https://github.com/saadkamal/opensky)** — 完成度极高的跨平台（macOS / Windows / Linux）Skydive 开源平替，提供 Apple 公证 DMG、签名 Windows EXE 与 Linux AppImage，原生对接 Gemini / ChatGPT Live 实时音视频。
+- **[elreco/opendive](https://github.com/elreco/opendive)** — 支持 Windows、macOS 和 Linux 的开源桌面智能体（MIT）。可通过语音或文字控制应用，使用 Cua Driver 执行操作，支持 ChatGPT、Gemini Live，也可在本地运行 Ollama 和 Whisper。
 - **[Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive)** — 跨平台 (`Apache-2.0`) 桌面操控与实时屏幕画布批注 Agent，集成本地 ASR、OCR、点击审批护栏与 MCP Server（可直接接入 Claude Code、Codex、Cursor）。
 - **[Abhishek764/opensky](https://github.com/Abhishek764/opensky)** — 跨平台 PySide6 (`MIT`) 语音/文字桌面自动化 Agent，支持看屏点击、输入及屏幕高亮引导。
 
