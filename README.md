@@ -13,6 +13,7 @@
 - [Open-Source Alternatives](#open-source-alternatives)
   - [Flagship & Dual-Brain Agents](#flagship--dual-brain-agents)
   - [Cross-Platform Desktop Clients](#cross-platform-desktop-clients)
+  - [Windows-First Agents](#windows-first-agents)
   - [100% Local & Offline Runtimes](#100-local--offline-runtimes)
   - [Ultra-Fast Native Rust / Swift / Go Implementations](#ultra-fast-native-rust--swift--go-implementations)
   - [MCP-Integrated & Robotics Extensions](#mcp-integrated--robotics-extensions)
@@ -52,6 +53,10 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 - **[saadkamal/opensky](https://github.com/saadkamal/opensky)** — Polished cross-platform (macOS / Windows / Linux) open-source Skydive alternative with Apple-notarized DMG, signed Windows EXE, Linux AppImage, and Gemini/ChatGPT Live voice + screen support.
 - **[Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive)** — Cross-platform (`Apache-2.0`) desktop steering and live canvas annotation agent with local ASR, OCR, click-approval safeguards, and MCP server integration (Claude Code, Codex, Cursor).
 - **[Abhishek764/opensky](https://github.com/Abhishek764/opensky)** — Cross-platform PySide6 (`MIT`) voice & text desktop automation agent that sees your screen, clicks, types, and draws on-screen guidance.
+
+### Windows-First Agents
+
+- **[SiddharthDevmurari/Jonathan](https://github.com/SiddharthDevmurari/Jonathan)** — Electron + C# UI Automation helper (`MIT`) for Windows 10/11: voice or text in English, Hindi and Hinglish; planner + doer models (Gemini by default on a free key; Claude, OpenAI and OpenRouter only after a built-in test); its own pointer so the user's mouse stays put; confirmation before send/pay/delete, which hands-free mode can't disable.
 
 ### 100% Local & Offline Runtimes
 
