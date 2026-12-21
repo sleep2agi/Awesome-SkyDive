@@ -70,6 +70,7 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 
 ### MCP-Integrated & Robotics Extensions
 
+- **[Undermove/meridian-browser](https://github.com/Undermove/meridian-browser)** — Open-source (`MIT`) Chromium browser for macOS and Windows with Space Dive built in (macOS, Apple Silicon): press ⌃⌥Space and speak, it works in any Mac app. Your own AI plans, Steelman Labs' Dexter-1 clicks on-device; asks before sending, deleting or buying; moving the mouse or Esc twice stops it. Also ships an MCP server for Claude Code, Codex and Cursor.
 - **[LambdaHumanoid/Awesome-skydive-robotics](https://github.com/LambdaHumanoid/Awesome-skydive-robotics)** — Curated experiments, demos, and benchmarks exploring Skydive-style streaming computer-use interfaces for embodied AI and robotics.
 
 ---
