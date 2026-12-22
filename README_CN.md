@@ -66,6 +66,7 @@
 - **[abuzar0013/spacedive](https://github.com/abuzar0013/spacedive)** — 原生 Swift (`MIT`) macOS 实时语音桌面操控 Agent，基于 Gemini Live API。
 - **[UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive)** — 原生 SwiftUI + AppKit (`Apache-2.0`) macOS 端侧语音桌面引导与操控助手。
 - **[colonelpanic8/freefall](https://github.com/colonelpanic8/freefall)** — 非官方原生 Rust 客户端 (`MIT`)，面向 Linux（Wayland/X11）与 Android，支持 WebRTC、穿透式墨迹叠层与悬浮条。
+- **[nhtera/oxidive](https://github.com/nhtera/oxidive)** — 面向 macOS 14+（Apple 芯片）的菜单栏 Agent，使用 Rust 与 Swift 编写（`Apache-2.0`，测试版），可用语音或文字控制。默认使用 Gemini Live，也可接入任意兼容 OpenAI 的 API（含本地 Ollama / LM Studio）；优先按辅助功能（Accessibility）名称查找控件，支持后台、Guide 与 Dry run 模式、撤销和 MCP。
 
 ### MCP 集成与具身机器人延伸
 
