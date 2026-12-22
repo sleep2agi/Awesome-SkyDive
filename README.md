@@ -67,6 +67,7 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 - **[abuzar0013/spacedive](https://github.com/abuzar0013/spacedive)** — Native Swift (`MIT`) macOS real-time AI voice computer-use agent powered by the Gemini Live API.
 - **[UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive)** — Native SwiftUI + AppKit (`Apache-2.0`) macOS desktop guidance and control agent with on-device speech.
 - **[colonelpanic8/freefall](https://github.com/colonelpanic8/freefall)** — Unofficial native Rust client (`MIT`) for Linux (Wayland/X11) & Android with WebRTC, click-through ink overlays, and floating bar.
+- **[nhtera/oxidive](https://github.com/nhtera/oxidive)** — macOS 14+ (Apple silicon) menu-bar agent in Rust and Swift (`Apache-2.0`, beta) controlled by voice or text. Uses Gemini Live by default, or any OpenAI-compatible API including local Ollama / LM Studio; finds controls by Accessibility names first, with background, Guide and Dry run modes, undo and MCP.
 
 ### MCP-Integrated & Robotics Extensions
 
