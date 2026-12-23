@@ -46,6 +46,7 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 
 - **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — *"Talk, it clicks."* The leading MIT-licensed open-source alternative to OpenAI Skydive. Streams change-gated ScreenCaptureKit frames and partial voice transcripts; uses a fast Decision Model (736ms for 5 typed judgments) alongside any Planner LLM; supports Dry-run, Background (no cursor hijacking), Drive, and Guide modes, plus double-Esc emergency stop.
 - **[wr-web/openskydive](https://github.com/wr-web/openskydive)** — Python (`Apache-2.0`) real-time streaming desktop computer-use agent with live screen + voice and streaming actions.
+- **[galfrevn/airflow](https://github.com/galfrevn/airflow)**: Voice agent for macOS 14+ on Apple Silicon (`Apache-2.0`). It can act on partial speech, use Ollama or LM Studio for planning, and replay learned steps locally.
 
 ### Cross-Platform Desktop Clients
 
