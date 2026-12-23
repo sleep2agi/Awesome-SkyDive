@@ -45,6 +45,7 @@
 
 - **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — *“Talk, it clicks.”* 目前星标最高的 MIT 开源 Skydive 平替。基于 ScreenCaptureKit 变化门控推帧与增量语音流，用毫秒级 Decision 模型（736ms 并行完成 5 项结构化判定）搭配任意 Planner 大模型；支持 Dry-run 演练、Background 后台无干扰操控、Drive 接管与 Guide 引导四种模式，并支持双击 Esc 硬急停。
 - **[wr-web/openskydive](https://github.com/wr-web/openskydive)** — Python (`Apache-2.0`) 实时流式桌面操控 Agent，支持实时屏幕+语音输入与流式动作下发。
+- **[galfrevn/airflow](https://github.com/galfrevn/airflow)**：适用于 Apple Silicon Mac 的语音助手（macOS 14+，`Apache-2.0`）。可在用户说话时开始执行操作，支持用 Ollama 或 LM Studio 规划任务，并可在本地重放学到的步骤。
 
 ### 跨平台桌面客户端
 
