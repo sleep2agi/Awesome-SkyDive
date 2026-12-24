@@ -52,6 +52,7 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 - **[saadkamal/opensky](https://github.com/saadkamal/opensky)** — Polished cross-platform (macOS / Windows / Linux) open-source Skydive alternative with Apple-notarized DMG, signed Windows EXE, Linux AppImage, and Gemini/ChatGPT Live voice + screen support.
 - **[Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive)** — Cross-platform (`Apache-2.0`) desktop steering and live canvas annotation agent with local ASR, OCR, click-approval safeguards, and MCP server integration (Claude Code, Codex, Cursor).
 - **[Abhishek764/opensky](https://github.com/Abhishek764/opensky)** — Cross-platform PySide6 (`MIT`) voice & text desktop automation agent that sees your screen, clicks, types, and draws on-screen guidance.
+- **[Projectmonetspace/Jester](https://github.com/Projectmonetspace/Jester)** — Python + Kotlin (`Apache-2.0`) assistant for Windows, Linux (X11), macOS (Apple silicon) and Android 11+. Any hosted, local or OpenAI-compatible model; computer and phone can be connected; sending, deleting and buying need a click.
 
 ### 100% Local & Offline Runtimes
 
