@@ -51,6 +51,7 @@
 - **[saadkamal/opensky](https://github.com/saadkamal/opensky)** — 完成度极高的跨平台（macOS / Windows / Linux）Skydive 开源平替，提供 Apple 公证 DMG、签名 Windows EXE 与 Linux AppImage，原生对接 Gemini / ChatGPT Live 实时音视频。
 - **[Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive)** — 跨平台 (`Apache-2.0`) 桌面操控与实时屏幕画布批注 Agent，集成本地 ASR、OCR、点击审批护栏与 MCP Server（可直接接入 Claude Code、Codex、Cursor）。
 - **[Abhishek764/opensky](https://github.com/Abhishek764/opensky)** — 跨平台 PySide6 (`MIT`) 语音/文字桌面自动化 Agent，支持看屏点击、输入及屏幕高亮引导。
+- **[LoveChef/ribbit](https://github.com/LoveChef/ribbit)** — 开源（`MIT`）的 macOS / Windows 悬浮桌面助手，使用自备 API key 调用 Claude computer use，控制前需确认。早期版本。
 
 ### 100% 本地离线运行时
 
