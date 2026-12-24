@@ -67,6 +67,7 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 - **[abuzar0013/spacedive](https://github.com/abuzar0013/spacedive)** — Native Swift (`MIT`) macOS real-time AI voice computer-use agent powered by the Gemini Live API.
 - **[UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive)** — Native SwiftUI + AppKit (`Apache-2.0`) macOS desktop guidance and control agent with on-device speech.
 - **[colonelpanic8/freefall](https://github.com/colonelpanic8/freefall)** — Unofficial native Rust client (`MIT`) for Linux (Wayland/X11) & Android with WebRTC, click-through ink overlays, and floating bar.
+- **[RitvikDayal/spacelaunch](https://github.com/RitvikDayal/spacelaunch)** — Native Rust (`MIT`) computer-use tool for Windows 11, with early Linux X11 support. Approval per app, on-device speech recognition, MCP server, Claude Code, API and local models, and saved tasks that run again without a model.
 
 ### MCP-Integrated & Robotics Extensions
 
