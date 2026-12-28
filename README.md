@@ -107,6 +107,7 @@ Modern open-source Skydive implementations converge on five engineering pillars:
 - [Awesome-Decision-Models](https://github.com/sleep2agi/Awesome-Decision-Models) — System One / Decision Models, single-pass calibrated APIs, open-weight routers & tabular predictors.
 - [Awesome-Voice-AI](https://github.com/sleep2agi/Awesome-Voice-AI) — Ultra-low-latency TTS, voice cloning, real-time voice agents, streaming ASR & omni audio models.
 - [Awesome-Computer-Use](https://github.com/sleep2agi/Awesome-Computer-Use) — Desktop & mobile CUAs, GUI grounding models, OS harnesses, sandboxes & OSWorld benchmarks.
+- [DeskPickThree](https://github.com/monlex13/desk-pick-three) - Filter 20 desktop assistants by operating system, offline support and voice or text input.
 - [Awesome-Browser-Use](https://github.com/sleep2agi/Awesome-Browser-Use) — Browser-Use agents, MCP/CLI browser drivers, headless/stealth infra & web extraction engines.
 
 ---

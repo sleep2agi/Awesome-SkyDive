@@ -105,6 +105,7 @@
 - [Awesome-Decision-Models](https://github.com/sleep2agi/Awesome-Decision-Models/blob/main/README_CN.md) — Decision 决策大模型（System 1 快脑层）、开源路由引擎与结构化表格预测模型。
 - [Awesome-Voice-AI](https://github.com/sleep2agi/Awesome-Voice-AI/blob/main/README_CN.md) — 超低延迟端侧 TTS、声音克隆、实时语音 Agent、流式 ASR 与全模态音频模型。
 - [Awesome-Computer-Use](https://github.com/sleep2agi/Awesome-Computer-Use/blob/main/README_CN.md) — 桌面与移动端 Computer-Use Agent、GUI 定位模型、OS 沙盒与 OSWorld 榜单。
+- [DeskPickThree](https://github.com/monlex13/desk-pick-three) - 按操作系统、是否支持离线使用和语音或文字输入筛选 20 款桌面助手。
 - [Awesome-Browser-Use](https://github.com/sleep2agi/Awesome-Browser-Use/blob/main/README_CN.md) — Browser-Use 智能体、浏览器 MCP/CLI 驱动、无头反检测基建与网页抽取引擎。
 
 ---
