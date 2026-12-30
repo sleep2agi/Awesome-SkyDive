@@ -90,6 +90,7 @@ Modern open-source Skydive implementations converge on five engineering pillars:
 
 - **[OSWorld](https://os-world.github.io/)** — Real-world cross-application desktop computer-use benchmark (OSWorld v2.1 used as a key speed & success benchmark for streaming agents).
 - **[ScreenSpot / ScreenSpot-Pro](https://github.com/njucckevin/SeeClick)** — GUI grounding benchmarks measuring element localization precision across high-resolution desktop monitors.
+- **[TickCUA Boards](https://huggingface.co/datasets/sungguk/TickCUA-Boards)** — Pairs two alert orders with the same final browser screen. The agent must click the matching report within 600 ms of activation.
 
 ---
 
