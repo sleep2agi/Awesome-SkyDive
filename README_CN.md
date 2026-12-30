@@ -89,6 +89,7 @@
 
 - **[OSWorld](https://os-world.github.io/)** — 真实跨应用桌面操作系统基准（OSWorld v2.1 已成为衡量流式桌面 Agent 速度与长程成功率的核心标尺）。
 - **[ScreenSpot / ScreenSpot-Pro](https://github.com/njucckevin/SeeClick)** — 聚焦高分屏与专业软件的 GUI 元素精准定位基准。
+- **[TickCUA Boards](https://huggingface.co/datasets/sungguk/TickCUA-Boards)** — 同一组提示以不同顺序出现，最终浏览器画面相同。智能体须在按钮启用后 600 毫秒内点击对应的报告。
 
 ---
 
