@@ -71,6 +71,7 @@ Launched by OpenAI in December 2026 (led by former Apple Shortcuts creator Ari W
 ### MCP-Integrated & Robotics Extensions
 
 - **[LambdaHumanoid/Awesome-skydive-robotics](https://github.com/LambdaHumanoid/Awesome-skydive-robotics)** — Curated experiments, demos, and benchmarks exploring Skydive-style streaming computer-use interfaces for embodied AI and robotics.
+- **[yozeg/skydive-focus-trail](https://github.com/yozeg/skydive-focus-trail)** — Notarized macOS focus tracker and MCP server (20 tools, 6 read-only resources, PostgreSQL 16) built for OpenAI Skydive, Codex, and Claude Code — tracks interrupted tasks, `/back` stack, safe Draft in Skydive handoffs, and opt-in Skydive listening watchdog.
 
 ---
 
